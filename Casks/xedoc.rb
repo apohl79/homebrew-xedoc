@@ -1,6 +1,6 @@
 cask "xedoc" do
-  version "1.118.0"
-  sha256 "0811e5db07724552bad66ba354a149f03fbb07b3bbfe83c12b8b3391d7221baa"
+  version "1.118.1"
+  sha256 "b9ad06adae83fa4f51d1a3e986d4b8244bc91569362c351dcf746fe25155ea06"
 
   url "https://github.com/apohl79/xedoc/releases/download/v#{version}/xedoc-macos-#{version}.zip"
   name "Xedoc"
